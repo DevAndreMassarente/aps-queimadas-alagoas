@@ -1,0 +1,50 @@
+# Ambiente virtual
+venv/
+ENV/
+env/
+.venv/
+
+# Arquivos de cache e temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.log
+*.tmp
+*.bak
+
+# Arquivos de configuração locais
+*.env
+*.ini
+*.cfg
+*.toml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Pastas de IDEs / editores
+.vscode/
+.idea/
+*.code-workspace
+
+# Arquivos de pacotes
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Arquivos de testes temporários
+.coverage
+htmlcov/
+pytest_cache/
+
+# Logs e relatórios
+*.log
+*.out
+*.err
+
+# Sistema operacional
+~$*
+*.swp
+*.swo
