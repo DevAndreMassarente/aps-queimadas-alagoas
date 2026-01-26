@@ -1,50 +1,25 @@
-# Ambiente virtual
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.venv/
 venv/
 ENV/
-env/
-.venv/
+.env
+.env.*
 
-# Arquivos de cache e temporários do Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.pdb
-*.log
-*.tmp
-*.bak
-
-# Arquivos de configuração locais
-*.env
-*.ini
-*.cfg
-*.toml
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Pastas de IDEs / editores
+# Tooling
 .vscode/
 .idea/
-*.code-workspace
+.streamlit/secrets.toml
 
-# Arquivos de pacotes
-*.egg
-*.egg-info/
-dist/
-build/
+# OS
+.DS_Store
+Thumbs.db
 
-# Arquivos de testes temporários
-.coverage
-htmlcov/
-pytest_cache/
-
-# Logs e relatórios
-*.log
-*.out
-*.err
-
-# Sistema operacional
-~$*
-*.swp
-*.swo
+# Reports / large files
+Queimadas Alagoas - APS 3S.zip
+Aps_3oS_Queimadas_Alagoas/
+*.pptx
+*.pdf
