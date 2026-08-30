@@ -11,7 +11,7 @@ colorama==0.4.6
 folium==0.20.0
 geopy>=2.4.1
 gitdb==4.0.12
-GitPython==3.1.45
+GitPython==3.1.58
 idna==3.11
 Jinja2==3.1.6
 jsonschema-specifications==2025.9.1
